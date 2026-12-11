@@ -98,7 +98,6 @@
 
 | Projeto | O que é | Status |
 |---------|---------|--------|
-| 📥 [Kinweb3_Downloads](https://github.com/Forextoolssoftwares/Kinweb3_Downloads) | Baixa vídeo e áudio de redes sociais no celular | ✅ Disponível |
 | 🔧 [Marido de Aluguel](https://github.com/Forextoolssoftwares/Marido-de-Aluguel) | Marketplace de serviços residenciais | 🚧 Em atualização |
 | 📄 [App Atestados](https://github.com/Forextoolssoftwares/App-Atestados) | Envio e gestão de atestados médicos | 🚧 Em atualização |
 | 🤖 [Jarvis](https://github.com/Forextoolssoftwares/Jarvis) | Assistente pessoal por voz com IA | 🚧 Em atualização |
@@ -107,6 +106,7 @@
 | 💰 [Juros de Apostas](https://github.com/Forextoolssoftwares/Juros-de-Apostas) | Calculadora de banca (juros compostos) | 🚧 Em atualização |
 | 📚 [App de Estudos](https://github.com/Forextoolssoftwares/App-Estudos) | Estante de PDFs offline por matéria | 🚧 Em atualização |
 | 🧽 [LimpaDisco](https://github.com/Forextoolssoftwares/LimpaDisco) | Saneamento seguro de disco (SHA-256) | 🚧 Em atualização |
+| 📥 [Kinweb3_Downloads](https://github.com/Forextoolssoftwares/Kinweb3_Downloads) | App Android de mídia, distribuído em APK | ✅ Disponível |
 
 > Novos projetos entram aqui conforme saem do forno. 🔥
 
@@ -114,19 +114,29 @@
 
 ## 📌 Projeto em destaque
 
-### 📥 [Kinweb3_Downloads](https://github.com/Forextoolssoftwares/Kinweb3_Downloads)
-App Android que baixa **vídeo e áudio** de várias redes (YouTube, Instagram, TikTok, X e outros) **direto no celular**, com login do Instagram e **atualização automática** embutida.
+### 🎓 [Kin Professores](https://prof.kinweb3softwares.org)
+Reforço escolar com **professores virtuais de inteligência artificial**. Eles não entregam a resposta pronta: perguntam, dão pistas e ajudam o aluno a aprender a pensar.
 
-<img src="https://img.shields.io/badge/Android-Kotlin-3DDC84?style=flat-square&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/atualização-automática-2EE6A6?style=flat-square" />
-<img src="https://img.shields.io/badge/status-em%20produção-26D9AE?style=flat-square" />
+**Teste 3 dias grátis, sem cartão** → [prof.kinweb3softwares.org](https://prof.kinweb3softwares.org)
 
 ---
 
 ## 📬 Vamos criar algo juntos?
 
 <p align="center">
-  <b>Marcos</b> &nbsp;•&nbsp; 📞 55 31 99380-3254
+  <b>Marcos Pereira</b>
+</p>
+
+<p align="center">
+  <a href="https://wa.me/5531993803254">WhatsApp 31 99380-3254</a> &nbsp;•&nbsp;
+  kinweb3softwares@gmail.com
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/marcos-pereira-sep%C3%B3-02b57b411">LinkedIn</a> &nbsp;•&nbsp;
+  <a href="https://www.instagram.com/kinweb3softwares">Instagram</a> &nbsp;•&nbsp;
+  <a href="https://www.tiktok.com/@kinweb3softwares">TikTok</a> &nbsp;•&nbsp;
+  <a href="https://www.youtube.com/@kinweb3tools">YouTube</a>
 </p>
 
 <p align="center"><sub>© Direitos reservados a <b>Kinweb3_Softwares</b></sub></p>
